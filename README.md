@@ -370,16 +370,11 @@ data into meaningful analytical insights.
 
 ## Author
 
-**Karan Chauhan**
+**Karan Kumar Chauhan**
 
 **B.Tech -- Computer Science Engineering (Data Science)**
 
-**Email:** `your-email@example.com`
-
-**GitHub:**
-[github.com/coderrzkaran18](https://github.com/coderrzkaran18)
-
-**LinkedIn:** `your-linkedin-profile`
+**Email:** `krnchauhan53@gmail.com`
 
 ------------------------------------------------------------------------
 
@@ -391,6 +386,3 @@ data into meaningful analytical insights.
 **Dataset:** Books Sales and Ratings -- Kaggle
 
 ------------------------------------------------------------------------
-
-⭐ If you found this project useful, consider giving the repository a
-star.
